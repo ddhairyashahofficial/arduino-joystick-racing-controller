@@ -84,6 +84,10 @@ python python/joystick_keyboard_racing.py
 | Left | A |
 | Right | D |
 
+<video controls>
+  <source src="assets/demo.mp4" type="video/mp4">
+</video>
+
 ## Future Improvements
 
 - Adjustable sensitivity
